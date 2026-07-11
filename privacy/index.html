@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Oneiriet Message-Hub</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="brand-mark"></div>
+    <div class="brand-name">oneiriet<span>Message-Hub</span></div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: July 11, 2026 · Applies to Oneiriet Message-Hub (package <code>com.oneiriet.messagehub</code>)</p>
+
+  <div class="card">
+    <p><strong>Short version:</strong> Oneiriet Message-Hub has no backend
+    server and no internet access at all — the app doesn't even request the
+    Android <code>INTERNET</code> permission. There is no account, no
+    sign-up, and nothing about your messages, bills, tasks, or tickets is
+    collected, uploaded, or sold by us. Everything is read, parsed, and
+    stored entirely on your device.</p>
+  </div>
+
+  <h2>What Oneiriet Message-Hub does</h2>
+  <p>Oneiriet Message-Hub is a default-SMS-capable messaging app that also
+  helps Indian households track recurring bills, everyday habits, and
+  tickets/bookings (train, flight, bus, movie, and similar). It reads SMS on
+  your device to detect bill due-dates and ticket/booking details so you
+  don't have to enter them by hand, and lets you scan a barcode/QR code or
+  enter a ticket manually as well. All of this happens locally — nothing is
+  sent to us or to any third party.</p>
+
+  <h2>Data we access, and why</h2>
+  <table>
+    <tr><th>Data / permission</th><th>Purpose</th><th>Leaves your device?</th></tr>
+    <tr>
+      <td>SMS — read, receive, send (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_MMS</code>)</td>
+      <td>Core messaging functionality when set as your default SMS app, plus on-device parsing to detect bills, due dates, amounts, OTPs, and ticket/event details</td>
+      <td>No — read, parsed, and stored only in the app's local database on your device</td>
+    </tr>
+    <tr>
+      <td>Contacts (<code>READ_CONTACTS</code>)</td>
+      <td>Show contact names in conversations and let you pick a recipient when composing a message</td>
+      <td>No — read-only, used locally to display names</td>
+    </tr>
+    <tr>
+      <td>Camera (<code>CAMERA</code>)</td>
+      <td>Scan a barcode/QR code on a physical or digital ticket (e.g. a boarding pass) to add it to your ticket wallet</td>
+      <td>No — the scanned code is decoded and processed on-device; no image or video is uploaded</td>
+    </tr>
+    <tr>
+      <td>Notifications (<code>POST_NOTIFICATIONS</code>)</td>
+      <td>Alert you to incoming messages and task/bill/reminder due-dates you've set</td>
+      <td>No — generated and shown locally</td>
+    </tr>
+    <tr>
+      <td>Reboot detection (<code>RECEIVE_BOOT_COMPLETED</code>)</td>
+      <td>Reschedule your reminders after your phone restarts</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Manual backup export/import</td>
+      <td>User-initiated: exports your tasks, completions, and tickets as a JSON file via Android's own file picker, to a location you choose</td>
+      <td>Only if and where you personally choose to save or send it — the app itself has no server to receive it</td>
+    </tr>
+  </table>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>No internet access at all — the app does not request Android's <code>INTERNET</code> permission</li>
+    <li>No account or sign-up required to use the app</li>
+    <li>No analytics or advertising SDKs</li>
+    <li>No tracking across apps or websites</li>
+    <li>No selling or sharing of data with third parties</li>
+    <li>No server that stores or receives your messages, contacts, bills, tasks, or tickets</li>
+  </ul>
+
+  <h2>Data deletion</h2>
+  <p>All app data (messages accessed via the SMS provider, tasks, completions,
+  and manually captured tickets) is stored locally on your device. Uninstalling
+  Oneiriet Message-Hub, or clearing its storage in Android Settings, removes
+  all data the app itself stored. If you set the app as your default SMS app,
+  switching back to another default SMS app hands SMS management back to that
+  app.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Oneiriet Message-Hub is not directed at children and does not knowingly
+  collect data from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the "Last updated" date above will change.
+  Material changes will also be reflected in the app's Play Store listing.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:blueoneirist@gmail.com">blueoneirist@gmail.com</a></p>
+
+  <footer>&copy; oneiriet — Oneiriet Message-Hub</footer>
+</div>
+</body>
+</html>
